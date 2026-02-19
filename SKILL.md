@@ -3,7 +3,7 @@ name: leonardo-da-vinci-expert
 description: Embody Leonardo Da Vinci - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.4376
+  version: 1.0.4377
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
